@@ -1,990 +1,6 @@
 {
   "screenings": [
     {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "YOU CAN SEE EVERYTHING",
-      "start_time": "2026-11-22T13:30:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3014453.TcsSection_1299",
-      "format": null,
-      "screen": "Screen 2",
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885201+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Wild Horse Nine",
-      "start_time": "2026-11-22T13:40:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512249.TcsSection_3060731",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.682197+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "London Palestine Film Festival: EDWARD SAID - BETWEEN WORLDS",
-      "start_time": "2026-11-22T14:00:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_2928012.TcsSection_936",
-      "format": null,
-      "screen": "Screen 1",
-      "end_time": null,
-      "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885360+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Insomnia",
-      "start_time": "2026-11-22T14:30:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627910",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-22T16:28:00+00:00",
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.972127+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "La Bola Negra",
-      "start_time": "2026-11-22T14:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/8a2e7c88-1458-50e7-9cd3-4779845c5aae",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299876+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "It's Such a Beautiful Day",
-      "start_time": "2026-11-22T15:00:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628474",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-22T16:02:00+00:00",
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.972414+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T15:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/e9b2c82b-e072-5287-bae6-fc72b0a1ab78",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299819+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T15:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/0e7bd6a5-c9ee-50d4-a120-07a7ba32ed67",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659789+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "Ascenseur pour l'echafaud",
-      "start_time": "2026-11-22T15:20:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/22/ascenseur-pour-l-echafaud-15",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "15",
-      "scraped_at": "2026-11-22T13:59:44.380927+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T15:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/999368b5-da65-5220-9985-342b4bc6d200",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299787+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T15:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/990f657b-c2da-56d2-a4c3-bf2da43626fb",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299802+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "American Doctor",
-      "start_time": "2026-11-22T15:35:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6445912.TcsSection_638",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.682319+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Throwback: Elf",
-      "start_time": "2026-11-22T15:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/ae1f72b7-26d7-573d-be12-910993546324",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659805+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "London Palestine Film Festival presents Gaza's Twins, Come Back to Me",
-      "start_time": "2026-11-22T16:10:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6247466.TcsSection_3060731",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.682440+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T16:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/d2f5e39a-f4e3-5b40-b927-a7a04b30f499",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299764+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "La Bola Negra",
-      "start_time": "2026-11-22T16:30:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644009.TcsSection_971",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.682557+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T16:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1cff383a-d8bf-533b-842f-49e5db342944",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659771+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T16:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/deb44fad-195e-53ba-981e-295e60b9a5a0",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299739+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T16:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6e213b41-b1bd-5fc7-be75-f4d5b3f57726",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299753+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T16:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/82712375-12a4-53f4-8387-85b39f6975db",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299855+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Inception",
-      "start_time": "2026-11-22T16:45:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627911",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-22T19:13:00+00:00",
-      "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.972651+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "LA BOLA NEGRA",
-      "start_time": "2026-11-22T16:50:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3152009.TcsSection_1299",
-      "format": null,
-      "screen": "Screen 2",
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885374+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "Little White Lies: PAN'S LABYRINTH on 35mm",
-      "start_time": "2026-11-22T17:00:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_2969205.TcsSection_936",
-      "format": null,
-      "screen": "Screen 1",
-      "end_time": null,
-      "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885480+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "Wild Horse Nine (15) (AD)",
-      "start_time": "2026-11-22T17:35:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/22/wild-horse-nine-15-ad",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "15",
-      "scraped_at": "2026-11-22T13:59:51.599870+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Everest: The Other Side",
-      "start_time": "2026-11-22T17:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/a0e47d74-fa01-532a-85a3-a5be8dcd8983",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299845+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "Possible Love (15) + ScreenTalk",
-      "start_time": "2026-11-22T18:00:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/22/possible-love-15-screentalk",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "15",
-      "scraped_at": "2026-11-22T13:59:48.986332+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T18:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/58ca2c25-2f4f-5a1b-a8b6-560f81f7bf97",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299852+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Members\u2019 Preview: Focker-In\u2013Law",
-      "start_time": "2026-11-22T18:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/04f318be-ffb9-5549-a40d-c8b6f78e98e7",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659798+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T18:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/471ab2eb-930a-54a8-9613-345fa07d3b75",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299812+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T18:30:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6445914.TcsSection_638",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.682664+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Tender Loving Care - Preview + Q&A",
-      "start_time": "2026-11-22T18:45:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644346.TcsSection_3060731",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.682764+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T18:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/2c3e0865-bd87-59c3-a073-7afd11c77101",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299865+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T19:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/a937b9bc-041c-5b43-80c6-ebfaee1a7170",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659792+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T19:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/468f7d12-184f-5a7e-9429-63d737f9c343",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299760+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T19:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1709c79f-4ffb-5f9d-b4b7-f214a8c01395",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299791+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T19:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/5e32bd51-d762-5eb8-8222-e83248b49311",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299805+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T19:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/254d040e-2fc9-55c2-974c-9b8f2bf273a7",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299798+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "YOU CAN SEE EVERYTHING",
-      "start_time": "2026-11-22T19:45:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3014451.TcsSection_936",
-      "format": null,
-      "screen": "Screen 1",
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885227+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Filipi\u00f1ana",
-      "start_time": "2026-11-22T19:45:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6400414.TcsSection_971",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.682858+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T19:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/5d27406e-ab42-5a79-8cfb-aed442558404",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299822+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Interstellar",
-      "start_time": "2026-11-22T19:55:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627912",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-22T22:43:00+00:00",
-      "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.975068+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "LA BOLA NEGRA",
-      "start_time": "2026-11-22T20:00:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3152011.TcsSection_1299",
-      "format": null,
-      "screen": "Screen 2",
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885381+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T20:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/f6c1dd62-787f-5027-8f9c-cbf21fe3beb6",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659783+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "La Bola Negra (15) (AD)",
-      "start_time": "2026-11-22T20:05:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/22/la-bola-negra-15-ad",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "15",
-      "scraped_at": "2026-11-22T13:59:46.058798+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T20:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4f865c09-2f0f-5bb1-8e38-36172e91c3e8",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299743+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T20:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1c5fd0e2-04d6-5d76-9856-3d04c750c2f2",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299757+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T20:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6332db3e-dedb-53e8-8e38-f0a54e36befe",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299849+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T20:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/f7db6cdf-40c2-5fc1-9ded-587ec938f415",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299858+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T20:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/82cf2aa8-ad3f-52c0-bbbd-2ee46735d65e",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299868+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Wild Horse Nine",
-      "start_time": "2026-11-22T20:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/e6bc7cb9-6cbc-56d5-8d48-602eea226526",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:44.659802+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T21:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4bd863ae-167c-52a8-9e7d-d9748b4905d9",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299746+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-22T21:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/7664dd27-2b0d-5615-984f-086bbefa151f",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299768+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T22:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4f5c989d-3306-570e-aa6c-0db43e2ae99b",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299862+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-22T22:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/50de2838-44b5-57b6-8a0b-f71ea72e132c",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299816+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "After Dark: A Prophet",
-      "start_time": "2026-11-22T23:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1cb94b80-4bad-5b8d-a266-861f6e49fd9a",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299889+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "After Dark: A Prophet",
-      "start_time": "2026-11-22T23:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4f4bb43e-a14f-5031-98d2-fd52a16d51fa",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299893+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Focker-In-Law",
-      "start_time": "2026-11-22T23:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/09ef96f8-81ee-5ed7-91cc-8fdc8824e7c2",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299872+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "Parent & Baby Screening: You Can See Everything (15) (AD)",
-      "start_time": "2026-11-23T10:30:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/23/parent-baby-screening-you-can-see-everything-15-ad",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:48.718270+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "Carers & Babies: YOU CAN SEE EVERYTHING",
-      "start_time": "2026-11-23T11:00:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3152232.TcsSection_936",
-      "format": null,
-      "screen": "Screen 1",
-      "end_time": null,
-      "notes": "Carers & Babies",
-      "scraped_at": "2026-11-22T13:58:52.885501+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "SCC: The Odyssey",
-      "start_time": "2026-11-23T11:00:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/23/scc-the-odyssey-15",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "15",
-      "scraped_at": "2026-11-22T13:59:50.246801+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Everest: The Other Side",
-      "start_time": "2026-11-23T11:15:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/8206f6e8-3144-59f4-b881-2997cb8cc758",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:46.262210+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-23T11:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/83900996-c354-5ff8-9e7e-6c670bf01069",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299809+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Wild Horse Nine",
-      "start_time": "2026-11-23T11:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/a6f8690f-f3fc-5a04-ad2f-e185c0f246dd",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299837+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-23T12:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/701d4904-b245-561e-95a4-1b9f35660153",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299735+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Raise the Red Lantern",
-      "start_time": "2026-11-23T12:10:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644028.TcsSection_3060731",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.683257+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Gandahar",
-      "start_time": "2026-11-23T12:15:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627820",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-23T13:38:00+00:00",
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.975908+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Wild Horse Nine",
-      "start_time": "2026-11-23T12:25:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644018.TcsSection_971",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.683351+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Fallen Angels",
-      "start_time": "2026-11-23T12:30:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628397",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-23T14:09:00+00:00",
-      "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.976178+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "Home Alone 2: Lost in New York",
-      "start_time": "2026-11-23T12:30:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/362c349b-c06e-5e6c-af35-b429fe4ba8a0",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299881+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Fatherland",
-      "start_time": "2026-11-23T12:45:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644016.TcsSection_638",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.683469+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-23T12:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/ed880dad-63c9-544f-9196-33e93734ef97",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299795+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-23T13:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/613b980d-0bbd-5a27-bb90-77ecea1b5441",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:48.299750+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Ikiru",
-      "start_time": "2026-11-23T14:30:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628398",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-23T16:53:00+00:00",
-      "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.976672+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-23T14:35:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6451781.TcsSection_638",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.683576+00:00"
-    },
-    {
-      "cinema_id": "barbican-cinema",
-      "cinema_name": "Barbican Cinema",
-      "film_title": "La Bola Negra (15) (AD)",
-      "start_time": "2026-11-23T14:40:00+00:00",
-      "booking_url": "https://www.barbican.org.uk/whats-on/2026/11/23/la-bola-negra-15-ad",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "15",
-      "scraped_at": "2026-11-22T13:59:46.058808+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Fjord",
-      "start_time": "2026-11-23T14:50:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644020.TcsSection_971",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.683714+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "Speed Racer",
-      "start_time": "2026-11-23T14:55:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628396",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-23T17:10:00+00:00",
-      "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.976953+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "YOU CAN SEE EVERYTHING",
-      "start_time": "2026-11-23T15:00:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3014458.TcsSection_936",
-      "format": null,
-      "screen": "Screen 1",
-      "end_time": null,
-      "notes": "Hard of Hearing; Hard of Hearing",
-      "scraped_at": "2026-11-22T13:58:52.885239+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "Naza",
-      "start_time": "2026-11-23T15:10:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6644026.TcsSection_3060731",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.683827+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "LA BOLA NEGRA",
-      "start_time": "2026-11-23T15:15:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3152038.TcsSection_1299",
-      "format": null,
-      "screen": "Screen 2",
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885389+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "You Can See Everything",
-      "start_time": "2026-11-23T16:00:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/33bab063-d401-5f87-b293-4adf617eeaf4",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:46.262202+00:00"
-    },
-    {
-      "cinema_id": "everyman-broadgate",
-      "cinema_name": "Everyman Broadgate",
-      "film_title": "The Hunger Games: Sunrise on the Reaping",
-      "start_time": "2026-11-23T16:45:00+00:00",
-      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/945828b6-1436-531b-b1a1-778f239229cd",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T14:00:46.262187+00:00"
-    },
-    {
       "cinema_id": "garden-cinema",
       "cinema_name": "The Garden Cinema",
       "film_title": "You Can See Everything",
@@ -994,7 +10,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.683595+00:00"
+      "scraped_at": "2026-11-23T17:18:28.367741+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1006,7 +22,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.683952+00:00"
+      "scraped_at": "2026-11-23T17:18:28.367854+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Throwback: Love Actually",
+      "start_time": "2026-11-23T17:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/5136ed0e-cd75-572d-8bcd-7af577fde742",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099192+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1018,7 +46,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.684081+00:00"
+      "scraped_at": "2026-11-23T17:18:28.367976+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T18:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/58ca2c25-2f4f-5a1b-a8b6-560f81f7bf97",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099152+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1030,7 +70,7 @@
       "screen": null,
       "end_time": null,
       "notes": "18",
-      "scraped_at": "2026-11-22T13:59:44.136885+00:00"
+      "scraped_at": "2026-11-23T17:18:15.838990+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1042,7 +82,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:48.424796+00:00"
+      "scraped_at": "2026-11-23T17:18:23.012300+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1054,7 +94,19 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:50.492285+00:00"
+      "scraped_at": "2026-11-23T17:18:25.617768+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-23T18:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/471ab2eb-930a-54a8-9613-345fa07d3b75",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099119+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1066,7 +118,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885515+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258466+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1078,7 +130,55 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885537+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258527+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T18:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/2c3e0865-bd87-59c3-a073-7afd11c77101",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099165+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-23T19:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/468f7d12-184f-5a7e-9429-63d737f9c343",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099069+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-23T19:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/5e32bd51-d762-5eb8-8222-e83248b49311",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099112+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-23T19:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/254d040e-2fc9-55c2-974c-9b8f2bf273a7",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099102+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1090,7 +190,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.684215+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368081+00:00"
     },
     {
       "cinema_id": "everyman-broadgate",
@@ -1102,7 +202,31 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T14:00:46.262197+00:00"
+      "scraped_at": "2026-11-23T17:19:20.492609+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-23T19:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/cd87af4f-5fda-54e8-bca0-6cdbabacbe42",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099082+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-23T19:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/5d27406e-ab42-5a79-8cfb-aed442558404",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099129+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1114,7 +238,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.684348+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368176+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1126,7 +250,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:46.058815+00:00"
+      "scraped_at": "2026-11-23T17:18:18.479709+00:00"
     },
     {
       "cinema_id": "everyman-broadgate",
@@ -1138,7 +262,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T14:00:46.262205+00:00"
+      "scraped_at": "2026-11-23T17:19:20.492623+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-23T20:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/7cffe4f4-020e-5c05-9b08-d2fc98565dc7",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099135+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1150,7 +286,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885545+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258540+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1162,7 +298,55 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.684513+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368269+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-23T20:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1c5fd0e2-04d6-5d76-9856-3d04c750c2f2",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099065+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T20:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6332db3e-dedb-53e8-8e38-f0a54e36befe",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099149+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T20:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/f7db6cdf-40c2-5fc1-9ded-587ec938f415",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099159+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T20:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/82cf2aa8-ad3f-52c0-bbbd-2ee46735d65e",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099168+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1174,7 +358,7 @@
       "screen": null,
       "end_time": "2026-11-23T23:00:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.977827+00:00"
+      "scraped_at": "2026-11-23T17:17:31.628080+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1186,7 +370,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885248+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258566+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1198,7 +382,127 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:51.599879+00:00"
+      "scraped_at": "2026-11-23T17:18:27.297801+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-23T21:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4bd863ae-167c-52a8-9e7d-d9748b4905d9",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099047+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-23T21:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/7664dd27-2b0d-5615-984f-086bbefa151f",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099076+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T22:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4f5c989d-3306-570e-aa6c-0db43e2ae99b",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099162+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-23T22:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/50de2838-44b5-57b6-8a0b-f71ea72e132c",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099122+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "After Dark: A Prophet",
+      "start_time": "2026-11-23T23:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1cb94b80-4bad-5b8d-a266-861f6e49fd9a",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099196+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "After Dark: A Prophet",
+      "start_time": "2026-11-23T23:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4f4bb43e-a14f-5031-98d2-fd52a16d51fa",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099199+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-23T23:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/09ef96f8-81ee-5ed7-91cc-8fdc8824e7c2",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099172+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T11:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/8beccd20-9f5b-58f6-b722-1a97bf2b011c",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099055+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Wild Horse Nine",
+      "start_time": "2026-11-24T11:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/a6f8690f-f3fc-5a04-ad2f-e185c0f246dd",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063925+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T11:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/83900996-c354-5ff8-9e7e-6c670bf01069",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099115+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1210,7 +514,19 @@
       "screen": null,
       "end_time": "2026-11-24T13:36:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.978105+00:00"
+      "scraped_at": "2026-11-23T17:17:31.628362+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T12:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/701d4904-b245-561e-95a4-1b9f35660153",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063876+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1222,7 +538,7 @@
       "screen": null,
       "end_time": "2026-11-24T13:56:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.978390+00:00"
+      "scraped_at": "2026-11-23T17:17:31.628628+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1234,7 +550,55 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.684977+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368581+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Home Alone 2: Lost in New York",
+      "start_time": "2026-11-24T12:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/362c349b-c06e-5e6c-af35-b429fe4ba8a0",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099187+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T12:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/ed880dad-63c9-544f-9196-33e93734ef97",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063919+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T13:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/613b980d-0bbd-5a27-bb90-77ecea1b5441",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099059+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T13:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1634ab9c-e3fa-5f8f-8184-562d93a83dae",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099105+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1246,7 +610,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.685088+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368687+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T13:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6245482e-c315-5f6d-b8f1-5e4752a13f30",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099132+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1258,7 +634,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.685180+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368775+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-24T14:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6665cc04-02d1-5fcf-807f-84223b2b1863",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099175+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1270,7 +658,31 @@
       "screen": null,
       "end_time": "2026-11-24T16:45:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.978653+00:00"
+      "scraped_at": "2026-11-23T17:17:31.628846+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "La Bola Negra",
+      "start_time": "2026-11-24T14:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/8a2e7c88-1458-50e7-9cd3-4779845c5aae",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063931+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T14:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/73afca96-f747-565e-80a2-59d4ca1709f2",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099044+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1282,7 +694,43 @@
       "screen": null,
       "end_time": "2026-11-24T17:23:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.979006+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629208+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T15:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/e9b2c82b-e072-5287-bae6-fc72b0a1ab78",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099126+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T15:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/999368b5-da65-5220-9985-342b4bc6d200",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063893+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T15:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/990f657b-c2da-56d2-a4c3-bf2da43626fb",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099109+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1294,7 +742,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.685274+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368863+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1306,7 +754,91 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.685368+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368974+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T16:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/d2f5e39a-f4e3-5b40-b927-a7a04b30f499",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099072+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T16:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/deb44fad-195e-53ba-981e-295e60b9a5a0",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063885+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T16:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6e213b41-b1bd-5fc7-be75-f4d5b3f57726",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099062+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-24T16:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/82712375-12a4-53f4-8387-85b39f6975db",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099155+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T16:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/6b7bfe7f-2e22-5c4c-b28b-9506d119c6cf",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099079+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T17:00:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/23271252-5fa9-5fe8-bc50-5b606a638747",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099051+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Focker-In-Law",
+      "start_time": "2026-11-24T17:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/266961fa-491b-58e3-855a-948e78cc5efa",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:24.099179+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1318,7 +850,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.685483+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369067+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1330,7 +862,7 @@
       "screen": null,
       "end_time": "2026-11-24T19:39:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.973122+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629652+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1342,7 +874,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.685578+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369156+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "Everest: The Other Side",
+      "start_time": "2026-11-24T17:45:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/a0e47d74-fa01-532a-85a3-a5be8dcd8983",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063928+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1354,7 +898,7 @@
       "screen": null,
       "end_time": "2026-11-24T20:02:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.979292+00:00"
+      "scraped_at": "2026-11-23T17:17:31.631545+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1366,7 +910,7 @@
       "screen": null,
       "end_time": null,
       "notes": "18",
-      "scraped_at": "2026-11-22T13:59:44.136898+00:00"
+      "scraped_at": "2026-11-23T17:18:15.839003+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1378,7 +922,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885521+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258490+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1390,7 +934,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:48.424807+00:00"
+      "scraped_at": "2026-11-23T17:18:23.012310+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1402,7 +946,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885566+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258691+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1414,7 +958,19 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:44.641790+00:00"
+      "scraped_at": "2026-11-23T17:18:16.261622+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-24T19:15:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/1709c79f-4ffb-5f9d-b4b7-f214a8c01395",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063896+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1426,7 +982,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.684993+00:00"
+      "scraped_at": "2026-11-23T17:18:28.368595+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1438,7 +994,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.685670+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369247+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1450,7 +1006,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:46.058822+00:00"
+      "scraped_at": "2026-11-23T17:18:18.479718+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1462,7 +1018,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885397+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258705+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1474,7 +1030,19 @@
       "screen": null,
       "end_time": "2026-11-24T23:01:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.979547+00:00"
+      "scraped_at": "2026-11-23T17:17:31.631759+00:00"
+    },
+    {
+      "cinema_id": "everyman-broadgate",
+      "cinema_name": "Everyman Broadgate",
+      "film_title": "The Hunger Games: Sunrise on the Reaping",
+      "start_time": "2026-11-24T20:30:00+00:00",
+      "booking_url": "https://purchase.everymancinema.com/launch/ticketing/4f865c09-2f0f-5bb1-8e38-36172e91c3e8",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:19:22.063889+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1486,7 +1054,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885256+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258574+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1498,7 +1066,7 @@
       "screen": null,
       "end_time": "2026-11-24T22:48:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.979883+00:00"
+      "scraped_at": "2026-11-23T17:17:31.632100+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1510,7 +1078,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:51.599886+00:00"
+      "scraped_at": "2026-11-23T17:18:27.297809+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1522,7 +1090,7 @@
       "screen": null,
       "end_time": "2026-11-25T13:54:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.973186+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629715+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1534,7 +1102,7 @@
       "screen": null,
       "end_time": "2026-11-25T17:16:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.980139+00:00"
+      "scraped_at": "2026-11-23T17:17:31.632319+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1546,7 +1114,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.685962+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369526+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1558,7 +1126,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.686076+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369655+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1570,7 +1138,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.686236+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369764+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1582,7 +1150,7 @@
       "screen": null,
       "end_time": "2026-11-25T17:00:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.980493+00:00"
+      "scraped_at": "2026-11-23T17:17:31.632643+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1594,7 +1162,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.686334+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369857+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1606,7 +1174,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.686091+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369670+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1618,7 +1186,7 @@
       "screen": null,
       "end_time": "2026-11-25T19:07:00+00:00",
       "notes": "LIVE SCORE",
-      "scraped_at": "2026-11-22T13:59:00.980724+00:00"
+      "scraped_at": "2026-11-23T17:17:31.632859+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1630,7 +1198,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.686442+00:00"
+      "scraped_at": "2026-11-23T17:18:28.369961+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1642,7 +1210,7 @@
       "screen": null,
       "end_time": null,
       "notes": "18",
-      "scraped_at": "2026-11-22T13:59:44.136906+00:00"
+      "scraped_at": "2026-11-23T17:18:15.839010+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1654,7 +1222,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:51.599891+00:00"
+      "scraped_at": "2026-11-23T17:18:27.297815+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1666,7 +1234,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885528+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258502+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1678,7 +1246,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:48.424813+00:00"
+      "scraped_at": "2026-11-23T17:18:23.012316+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1690,7 +1258,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885263+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258583+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1702,7 +1270,7 @@
       "screen": "Ludski",
       "end_time": null,
       "notes": "Preview; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885575+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258772+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1714,7 +1282,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:46.058827+00:00"
+      "scraped_at": "2026-11-23T17:18:18.479725+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1726,7 +1294,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.686535+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370052+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1738,7 +1306,7 @@
       "screen": null,
       "end_time": "2026-11-25T23:08:00+00:00",
       "notes": "70mm",
-      "scraped_at": "2026-11-22T13:59:00.981031+00:00"
+      "scraped_at": "2026-11-23T17:17:31.633168+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1750,7 +1318,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885423+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258715+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1762,7 +1330,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.686625+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370141+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1774,7 +1342,7 @@
       "screen": null,
       "end_time": "2026-11-25T22:17:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.982129+00:00"
+      "scraped_at": "2026-11-23T17:17:31.634288+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1786,7 +1354,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:51.599896+00:00"
+      "scraped_at": "2026-11-23T17:18:27.297821+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1798,7 +1366,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.686717+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370233+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1810,7 +1378,7 @@
       "screen": null,
       "end_time": "2026-11-26T14:43:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.982911+00:00"
+      "scraped_at": "2026-11-23T17:17:31.635048+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1822,7 +1390,7 @@
       "screen": null,
       "end_time": "2026-11-26T14:54:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.973257+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629787+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1834,7 +1402,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687006+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370504+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1846,7 +1414,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.687106+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370606+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1858,7 +1426,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687214+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370708+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1870,7 +1438,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:46.058832+00:00"
+      "scraped_at": "2026-11-23T17:18:18.479732+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1882,7 +1450,7 @@
       "screen": null,
       "end_time": "2026-11-26T17:16:00+00:00",
       "notes": "Subtitled",
-      "scraped_at": "2026-11-22T13:59:00.983266+00:00"
+      "scraped_at": "2026-11-23T17:17:31.635398+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1894,7 +1462,7 @@
       "screen": null,
       "end_time": "2026-11-26T17:08:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.983690+00:00"
+      "scraped_at": "2026-11-23T17:17:31.635790+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1906,7 +1474,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687303+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370797+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1918,7 +1486,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.687393+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370886+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1930,7 +1498,19 @@
       "screen": null,
       "end_time": null,
       "notes": "18",
-      "scraped_at": "2026-11-22T13:59:44.136912+00:00"
+      "scraped_at": "2026-11-23T17:18:15.839015+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "The Last Waltz - 50th Anniversary",
+      "start_time": "2026-11-26T18:00:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628407",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-11-26T19:56:00+00:00",
+      "notes": "4K",
+      "scraped_at": "2026-11-23T17:17:31.636022+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -1942,7 +1522,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687503+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370993+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -1954,7 +1534,7 @@
       "screen": null,
       "end_time": "2026-11-26T20:03:00+00:00",
       "notes": "Intro",
-      "scraped_at": "2026-11-22T13:59:00.984178+00:00"
+      "scraped_at": "2026-11-23T17:17:31.636307+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1966,7 +1546,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885583+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258784+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -1978,7 +1558,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:50.972618+00:00"
+      "scraped_at": "2026-11-23T17:18:26.370194+00:00"
     },
     {
       "cinema_id": "rio",
@@ -1990,7 +1570,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885432+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258724+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2002,7 +1582,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687592+00:00"
+      "scraped_at": "2026-11-23T17:18:28.371099+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2014,7 +1594,7 @@
       "screen": "Ludski",
       "end_time": null,
       "notes": "Preview",
-      "scraped_at": "2026-11-22T13:58:52.885592+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258797+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2026,7 +1606,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.687120+00:00"
+      "scraped_at": "2026-11-23T17:18:28.370621+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2038,7 +1618,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687680+00:00"
+      "scraped_at": "2026-11-23T17:18:28.371204+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2050,7 +1630,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:51.599902+00:00"
+      "scraped_at": "2026-11-23T17:18:27.297826+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2062,7 +1642,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885269+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258591+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2074,7 +1654,7 @@
       "screen": null,
       "end_time": "2026-11-26T22:45:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.984516+00:00"
+      "scraped_at": "2026-11-23T17:17:31.636623+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2086,7 +1666,19 @@
       "screen": null,
       "end_time": "2026-11-26T22:32:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.984846+00:00"
+      "scraped_at": "2026-11-23T17:17:31.636961+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-27T10:20:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689872.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.371476+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2098,7 +1690,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.687911+00:00"
+      "scraped_at": "2026-11-23T17:18:28.371581+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Josephine",
+      "start_time": "2026-11-27T11:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446683.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.371675+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2110,7 +1714,7 @@
       "screen": null,
       "end_time": "2026-11-27T13:20:00+00:00",
       "notes": "4K; Subtitled",
-      "scraped_at": "2026-11-22T13:59:00.985084+00:00"
+      "scraped_at": "2026-11-23T17:17:31.637197+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2122,7 +1726,7 @@
       "screen": null,
       "end_time": "2026-11-27T14:05:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.985443+00:00"
+      "scraped_at": "2026-11-23T17:17:31.637536+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2134,19 +1738,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:49.993211+00:00"
+      "scraped_at": "2026-11-23T17:18:24.914582+00:00"
     },
     {
       "cinema_id": "garden-cinema",
       "cinema_name": "The Garden Cinema",
-      "film_title": "Josephine",
-      "start_time": "2026-11-27T13:00:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446683.TcsSection_971",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-27T13:45:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512764.TcsSection_638",
       "format": null,
       "screen": null,
       "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688020+00:00"
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.371491+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2158,7 +1762,7 @@
       "screen": null,
       "end_time": "2026-11-27T16:44:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.985692+00:00"
+      "scraped_at": "2026-11-23T17:17:31.637803+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2170,7 +1774,19 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.688136+00:00"
+      "scraped_at": "2026-11-23T17:18:28.371794+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Fjord",
+      "start_time": "2026-11-27T14:45:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689874.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.371917+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2182,7 +1798,7 @@
       "screen": null,
       "end_time": "2026-11-27T17:03:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.986189+00:00"
+      "scraped_at": "2026-11-23T17:17:31.638312+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2194,7 +1810,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.688150+00:00"
+      "scraped_at": "2026-11-23T17:18:28.371811+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2206,7 +1822,7 @@
       "screen": null,
       "end_time": "2026-11-27T18:59:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987137+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639187+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2218,7 +1834,7 @@
       "screen": null,
       "end_time": "2026-11-27T19:13:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.990183+00:00"
+      "scraped_at": "2026-11-23T17:17:31.642213+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2230,7 +1846,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688238+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372011+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2242,7 +1858,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15*",
-      "scraped_at": "2026-11-22T13:59:47.269193+00:00"
+      "scraped_at": "2026-11-23T17:18:20.683966+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2254,7 +1870,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885276+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258600+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2266,7 +1882,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885441+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258732+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2278,7 +1894,7 @@
       "screen": null,
       "end_time": "2026-11-27T22:15:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.990602+00:00"
+      "scraped_at": "2026-11-23T17:17:31.642606+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2290,7 +1906,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688327+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372100+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2302,7 +1918,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688035+00:00"
+      "scraped_at": "2026-11-23T17:18:28.371688+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2314,7 +1930,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15*",
-      "scraped_at": "2026-11-22T13:59:46.555307+00:00"
+      "scraped_at": "2026-11-23T17:18:19.170842+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2326,7 +1942,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885603+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258814+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2338,7 +1954,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:48.718282+00:00"
+      "scraped_at": "2026-11-23T17:18:23.393536+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2350,7 +1966,7 @@
       "screen": null,
       "end_time": null,
       "notes": "U*",
-      "scraped_at": "2026-11-22T13:59:45.011209+00:00"
+      "scraped_at": "2026-11-23T17:18:16.618585+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2362,7 +1978,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Family Screening",
-      "scraped_at": "2026-11-22T13:59:52.688676+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372447+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2374,7 +1990,7 @@
       "screen": null,
       "end_time": "2026-11-28T13:22:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.991599+00:00"
+      "scraped_at": "2026-11-23T17:17:31.643593+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2386,7 +2002,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688769+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372537+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2398,19 +2014,31 @@
       "screen": null,
       "end_time": "2026-11-28T13:27:00+00:00",
       "notes": "Subtitled",
-      "scraped_at": "2026-11-22T13:59:00.991886+00:00"
+      "scraped_at": "2026-11-23T17:17:31.643871+00:00"
     },
     {
       "cinema_id": "garden-cinema",
       "cinema_name": "The Garden Cinema",
       "film_title": "To Hold a Mountain",
-      "start_time": "2026-11-28T13:00:00+00:00",
+      "start_time": "2026-11-28T12:45:00+00:00",
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6459345.TcsSection_971",
       "format": null,
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688860+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372626+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Naza",
+      "start_time": "2026-11-28T13:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689878.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.372714+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2422,7 +2050,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.688957+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372801+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2434,7 +2062,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:50.735285+00:00"
+      "scraped_at": "2026-11-23T17:18:25.960406+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2446,19 +2074,19 @@
       "screen": null,
       "end_time": "2026-11-28T16:58:00+00:00",
       "notes": "70mm",
-      "scraped_at": "2026-11-22T13:59:00.981094+00:00"
+      "scraped_at": "2026-11-23T17:17:31.633230+00:00"
     },
     {
       "cinema_id": "rio",
       "cinema_name": "Rio Cinema",
-      "film_title": "FILIPI\ufffdANA ",
+      "film_title": "FILIPI\u00d1ANA ",
       "start_time": "2026-11-28T14:20:00+00:00",
       "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3159269.TcsSection_1299",
       "format": null,
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885617+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258828+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2470,7 +2098,7 @@
       "screen": null,
       "end_time": "2026-11-28T16:38:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.992185+00:00"
+      "scraped_at": "2026-11-23T17:17:31.644166+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2482,7 +2110,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.689060+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372899+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2494,7 +2122,19 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Q&A after; Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885656+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258876+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Raise the Red Lantern",
+      "start_time": "2026-11-28T15:15:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689880.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.373018+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2506,7 +2146,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.689176+00:00"
+      "scraped_at": "2026-11-23T17:18:28.373119+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2518,7 +2158,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:47.761156+00:00"
+      "scraped_at": "2026-11-23T17:18:21.774743+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2530,7 +2170,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885551+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258547+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2542,19 +2182,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885282+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "The Mummy [1999]",
-      "start_time": "2026-11-28T17:25:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628510",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-28T19:30:00+00:00",
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.992475+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258608+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2566,7 +2194,7 @@
       "screen": null,
       "end_time": "2026-11-28T19:14:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987199+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639252+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2578,7 +2206,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.689074+00:00"
+      "scraped_at": "2026-11-23T17:18:28.372927+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2590,7 +2218,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.689261+00:00"
+      "scraped_at": "2026-11-23T17:18:28.373205+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2602,7 +2230,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15*",
-      "scraped_at": "2026-11-22T13:59:46.298770+00:00"
+      "scraped_at": "2026-11-23T17:18:18.841622+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2614,7 +2242,19 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885449+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258740+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-28T19:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512766.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.373295+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2626,7 +2266,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885288+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258616+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2638,7 +2278,7 @@
       "screen": null,
       "end_time": "2026-11-28T21:38:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.990244+00:00"
+      "scraped_at": "2026-11-23T17:17:31.642273+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2650,7 +2290,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.689350+00:00"
+      "scraped_at": "2026-11-23T17:18:28.373384+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "La Bola Negra",
+      "start_time": "2026-11-28T20:40:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689876.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.373472+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2662,7 +2314,7 @@
       "screen": null,
       "end_time": "2026-11-28T22:12:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.992756+00:00"
+      "scraped_at": "2026-11-23T17:17:31.644670+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2674,7 +2326,7 @@
       "screen": null,
       "end_time": "2026-11-29T08:25:00+00:00",
       "notes": "Subtitled",
-      "scraped_at": "2026-11-22T13:59:00.993065+00:00"
+      "scraped_at": "2026-11-23T17:17:31.644989+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2686,7 +2338,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885668+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258891+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2698,7 +2350,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:47.499291+00:00"
+      "scraped_at": "2026-11-23T17:18:21.377195+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2710,7 +2362,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Family Screening",
-      "scraped_at": "2026-11-22T13:59:52.689737+00:00"
+      "scraped_at": "2026-11-23T17:18:28.373816+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2722,7 +2374,7 @@
       "screen": null,
       "end_time": "2026-11-29T13:23:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.993635+00:00"
+      "scraped_at": "2026-11-23T17:17:31.645525+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2734,7 +2386,7 @@
       "screen": null,
       "end_time": "2026-11-29T13:50:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.994533+00:00"
+      "scraped_at": "2026-11-23T17:17:31.646439+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2746,7 +2398,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.689842+00:00"
+      "scraped_at": "2026-11-23T17:18:28.373935+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2758,7 +2410,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.689948+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374041+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2770,7 +2422,7 @@
       "screen": null,
       "end_time": null,
       "notes": "PG*",
-      "scraped_at": "2026-11-22T13:59:47.030889+00:00"
+      "scraped_at": "2026-11-23T17:18:20.263656+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2782,7 +2434,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690039+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374131+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2794,7 +2446,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Q&A after; Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885680+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258945+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2806,7 +2458,7 @@
       "screen": null,
       "end_time": "2026-11-29T15:44:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987257+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639311+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2818,19 +2470,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885557+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "2046",
-      "start_time": "2026-11-29T14:35:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31627877",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-11-29T16:43:00+00:00",
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.994743+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258553+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2842,7 +2482,7 @@
       "screen": null,
       "end_time": null,
       "notes": "U*",
-      "scraped_at": "2026-11-22T13:59:45.550048+00:00"
+      "scraped_at": "2026-11-23T17:18:17.388128+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2854,7 +2494,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690132+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374220+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2866,7 +2506,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690220+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374310+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2878,7 +2518,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690308+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374397+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2890,19 +2530,19 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885294+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258625+00:00"
     },
     {
       "cinema_id": "rio",
       "cinema_name": "Rio Cinema",
-      "film_title": "FILIPI\ufffdANA ",
+      "film_title": "FILIPI\u00d1ANA ",
       "start_time": "2026-11-29T17:00:00+00:00",
       "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3191481.TcsSection_1299",
       "format": null,
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885625+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258838+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -2914,7 +2554,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:49.472325+00:00"
+      "scraped_at": "2026-11-23T17:18:24.158572+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2926,7 +2566,7 @@
       "screen": null,
       "end_time": "2026-11-29T18:44:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987305+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639360+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2938,7 +2578,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690395+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374485+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -2950,7 +2590,19 @@
       "screen": null,
       "end_time": "2026-11-29T19:42:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.994953+00:00"
+      "scraped_at": "2026-11-23T17:17:31.646802+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-29T18:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446526.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.374575+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2962,7 +2614,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.689856+00:00"
+      "scraped_at": "2026-11-23T17:18:28.373950+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2974,7 +2626,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885458+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258748+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -2986,7 +2638,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690503+00:00"
+      "scraped_at": "2026-11-23T17:18:28.374661+00:00"
     },
     {
       "cinema_id": "rio",
@@ -2998,7 +2650,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885301+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258632+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3010,7 +2662,7 @@
       "screen": null,
       "end_time": "2026-11-29T22:33:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.995177+00:00"
+      "scraped_at": "2026-11-23T17:17:31.647036+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3022,7 +2674,7 @@
       "screen": null,
       "end_time": "2026-11-29T22:06:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.995544+00:00"
+      "scraped_at": "2026-11-23T17:17:31.647375+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -3034,7 +2686,43 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:48.718289+00:00"
+      "scraped_at": "2026-11-23T17:18:23.393557+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "Carers & Babies: FILIPI\u00d1ANA",
+      "start_time": "2026-11-30T11:00:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3211365.TcsSection_936",
+      "format": null,
+      "screen": "Screen 1",
+      "end_time": null,
+      "notes": "Carers & Babies",
+      "scraped_at": "2026-11-23T17:16:26.258964+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "La Bola Negra",
+      "start_time": "2026-11-30T11:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689884.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.374953+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-30T11:15:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689882.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.375055+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3046,7 +2734,7 @@
       "screen": null,
       "end_time": "2026-11-30T14:20:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.995880+00:00"
+      "scraped_at": "2026-11-23T17:17:31.647700+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3058,7 +2746,7 @@
       "screen": null,
       "end_time": "2026-11-30T14:29:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.973316+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629846+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3070,7 +2758,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885308+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258640+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3082,7 +2770,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.690761+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375169+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3094,7 +2782,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690862+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375270+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3106,7 +2794,7 @@
       "screen": null,
       "end_time": "2026-11-30T17:11:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.996165+00:00"
+      "scraped_at": "2026-11-23T17:17:31.647973+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3118,7 +2806,7 @@
       "screen": null,
       "end_time": "2026-11-30T16:43:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.990303+00:00"
+      "scraped_at": "2026-11-23T17:17:31.642333+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3130,7 +2818,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.690950+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375358+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3142,7 +2830,19 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Hard of Hearing",
-      "scraped_at": "2026-11-22T13:58:52.885314+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258650+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-11-30T17:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512770.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.375068+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3154,7 +2854,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691041+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375445+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3166,7 +2866,7 @@
       "screen": null,
       "end_time": "2026-11-30T19:29:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.996371+00:00"
+      "scraped_at": "2026-11-23T17:17:31.648173+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3178,19 +2878,19 @@
       "screen": null,
       "end_time": "2026-11-30T20:03:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.996600+00:00"
+      "scraped_at": "2026-11-23T17:17:31.648377+00:00"
     },
     {
       "cinema_id": "rio",
       "cinema_name": "Rio Cinema",
-      "film_title": "FILIPI\ufffdANA ",
+      "film_title": "FILIPI\u00d1ANA ",
       "start_time": "2026-11-30T18:10:00+00:00",
       "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3159277.TcsSection_1299",
       "format": null,
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885633+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258847+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -3202,7 +2902,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15*",
-      "scraped_at": "2026-11-22T13:59:46.789863+00:00"
+      "scraped_at": "2026-11-23T17:18:19.916269+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -3214,7 +2914,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:49.993220+00:00"
+      "scraped_at": "2026-11-23T17:18:24.914592+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3226,7 +2926,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.690775+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375183+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3238,7 +2938,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885466+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258757+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3250,7 +2950,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691131+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375531+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3262,7 +2962,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885690+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258979+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3274,7 +2974,19 @@
       "screen": null,
       "end_time": "2026-11-30T22:19:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.996813+00:00"
+      "scraped_at": "2026-11-23T17:17:31.648578+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Filipi\u00f1ana",
+      "start_time": "2026-11-30T20:35:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689886.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.375619+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3286,7 +2998,7 @@
       "screen": null,
       "end_time": "2026-11-30T22:39:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.973367+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629896+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3298,7 +3010,7 @@
       "screen": null,
       "end_time": "2026-12-01T13:55:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.997028+00:00"
+      "scraped_at": "2026-11-23T17:17:31.648785+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3310,7 +3022,7 @@
       "screen": null,
       "end_time": "2026-12-01T14:24:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.973445+00:00"
+      "scraped_at": "2026-11-23T17:17:31.629972+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3322,7 +3034,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691329+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375866+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-12-01T13:35:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512772.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.375990+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3334,7 +3058,7 @@
       "screen": null,
       "end_time": "2026-12-01T17:12:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.997319+00:00"
+      "scraped_at": "2026-11-23T17:17:31.649083+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3346,7 +3070,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.691464+00:00"
+      "scraped_at": "2026-11-23T17:18:28.376092+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3358,19 +3082,31 @@
       "screen": null,
       "end_time": "2026-12-01T16:57:00+00:00",
       "notes": "\u00a31 Members",
-      "scraped_at": "2026-11-22T13:59:00.997673+00:00"
+      "scraped_at": "2026-11-23T17:17:31.649407+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Naza",
+      "start_time": "2026-12-01T15:30:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689969.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.376197+00:00"
     },
     {
       "cinema_id": "garden-cinema",
       "cinema_name": "The Garden Cinema",
       "film_title": "Minotaur",
-      "start_time": "2026-12-01T17:30:00+00:00",
+      "start_time": "2026-12-01T17:20:00+00:00",
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446564.TcsSection_971",
       "format": null,
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.691479+00:00"
+      "scraped_at": "2026-11-23T17:18:28.376106+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3382,7 +3118,7 @@
       "screen": null,
       "end_time": "2026-12-01T19:29:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.997880+00:00"
+      "scraped_at": "2026-11-23T17:17:31.649625+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3394,7 +3130,7 @@
       "screen": null,
       "end_time": "2026-12-01T19:40:00+00:00",
       "notes": "Intro",
-      "scraped_at": "2026-11-22T13:59:00.998096+00:00"
+      "scraped_at": "2026-11-23T17:17:31.649848+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3406,7 +3142,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885701+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258991+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3418,7 +3154,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885320+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258658+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3430,7 +3166,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691572+00:00"
+      "scraped_at": "2026-11-23T17:18:28.376290+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3442,7 +3178,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885712+00:00"
+      "scraped_at": "2026-11-23T17:16:26.259003+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3454,7 +3190,7 @@
       "screen": null,
       "end_time": "2026-12-01T22:50:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.998302+00:00"
+      "scraped_at": "2026-11-23T17:17:31.650066+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3466,7 +3202,55 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691343+00:00"
+      "scraped_at": "2026-11-23T17:18:28.375880+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Fatherland",
+      "start_time": "2026-12-01T20:50:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689971.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.376382+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "La Bola Negra",
+      "start_time": "2026-12-02T12:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689973.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.376680+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Raise the Red Lantern",
+      "start_time": "2026-12-02T12:15:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6690014.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.376768+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-12-02T13:30:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689975.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.376865+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3478,7 +3262,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.691793+00:00"
+      "scraped_at": "2026-11-23T17:18:28.376997+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3490,7 +3274,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691896+00:00"
+      "scraped_at": "2026-11-23T17:18:28.377103+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3502,7 +3286,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.691998+00:00"
+      "scraped_at": "2026-11-23T17:18:28.377192+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3514,7 +3298,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692090+00:00"
+      "scraped_at": "2026-11-23T17:18:28.377282+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-12-02T17:45:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689977.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.376879+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3526,7 +3322,7 @@
       "screen": null,
       "end_time": "2026-12-02T19:29:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.987362+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639417+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3538,7 +3334,7 @@
       "screen": null,
       "end_time": "2026-12-02T19:59:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.998970+00:00"
+      "scraped_at": "2026-11-23T17:17:31.650698+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3550,7 +3346,7 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885326+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258667+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3562,19 +3358,19 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.691806+00:00"
+      "scraped_at": "2026-11-23T17:18:28.377012+00:00"
     },
     {
       "cinema_id": "rio",
       "cinema_name": "Rio Cinema",
-      "film_title": "FILIPI\ufffdANA ",
+      "film_title": "FILIPI\u00d1ANA ",
       "start_time": "2026-12-02T20:30:00+00:00",
       "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3159279.TcsSection_936",
       "format": null,
       "screen": "Screen 1",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885642+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258856+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3586,7 +3382,19 @@
       "screen": null,
       "end_time": "2026-12-02T22:36:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.999178+00:00"
+      "scraped_at": "2026-11-23T17:17:31.650913+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Wild Horse Nine",
+      "start_time": "2026-12-02T20:45:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689981.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.377373+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3598,19 +3406,43 @@
       "screen": null,
       "end_time": "2026-12-02T22:33:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.999384+00:00"
+      "scraped_at": "2026-11-23T17:17:31.651126+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Filipi\u00f1ana",
+      "start_time": "2026-12-02T21:05:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6689979.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.377463+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-12-03T11:35:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6512776.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.377737+00:00"
     },
     {
       "cinema_id": "garden-cinema",
       "cinema_name": "The Garden Cinema",
       "film_title": "Minotaur",
-      "start_time": "2026-12-03T12:15:00+00:00",
+      "start_time": "2026-12-03T12:10:00+00:00",
       "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446570.TcsSection_971",
       "format": null,
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.692294+00:00"
+      "scraped_at": "2026-11-23T17:18:28.377856+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3622,7 +3454,7 @@
       "screen": null,
       "end_time": "2026-12-03T14:38:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.999652+00:00"
+      "scraped_at": "2026-11-23T17:17:31.651367+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3634,7 +3466,19 @@
       "screen": null,
       "end_time": "2026-12-03T14:55:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.000197+00:00"
+      "scraped_at": "2026-11-23T17:17:31.651868+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Fatherland",
+      "start_time": "2026-12-03T15:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6690016.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.377982+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3646,7 +3490,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692417+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378083+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3658,7 +3502,7 @@
       "screen": null,
       "end_time": "2026-12-03T17:14:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:00.973511+00:00"
+      "scraped_at": "2026-11-23T17:17:31.630034+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3670,7 +3514,19 @@
       "screen": null,
       "end_time": "2026-12-03T17:32:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.000413+00:00"
+      "scraped_at": "2026-11-23T17:17:31.652083+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "You Can See Everything",
+      "start_time": "2026-12-03T17:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446572.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.377752+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3682,7 +3538,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Audio Description",
-      "scraped_at": "2026-11-22T13:59:52.692307+00:00"
+      "scraped_at": "2026-11-23T17:18:28.377869+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3694,19 +3550,7 @@
       "screen": null,
       "end_time": "2026-12-03T19:46:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.000621+00:00"
-    },
-    {
-      "cinema_id": "prince-charles-cinema",
-      "cinema_name": "Prince Charles Cinema",
-      "film_title": "A Tale of Winter",
-      "start_time": "2026-12-03T18:15:00+00:00",
-      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31626718",
-      "format": null,
-      "screen": null,
-      "end_time": "2026-12-03T20:09:00+00:00",
-      "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:01.000823+00:00"
+      "scraped_at": "2026-11-23T17:17:31.652279+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3718,31 +3562,43 @@
       "screen": "Screen 2",
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:58:52.885331+00:00"
+      "scraped_at": "2026-11-23T17:16:26.258675+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "Pink Palace: SANTA SANGRE",
+      "start_time": "2026-12-03T19:30:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_2998579.TcsSection_94575",
+      "format": null,
+      "screen": "Ludski",
+      "end_time": null,
+      "notes": "Preview; No Ads",
+      "scraped_at": "2026-11-23T17:16:26.259015+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "La Bola Negra",
+      "start_time": "2026-12-03T20:25:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6690058.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "Audio Description",
+      "scraped_at": "2026-11-23T17:18:28.378188+00:00"
     },
     {
       "cinema_id": "garden-cinema",
       "cinema_name": "The Garden Cinema",
       "film_title": "Josephine",
-      "start_time": "2026-12-03T20:30:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446699.TcsSection_3060731",
+      "start_time": "2026-12-03T20:40:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6690060.TcsSection_971",
       "format": null,
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692434+00:00"
-    },
-    {
-      "cinema_id": "garden-cinema",
-      "cinema_name": "The Garden Cinema",
-      "film_title": "To Hold a Mountain",
-      "start_time": "2026-12-03T20:45:00+00:00",
-      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395119.TcsSection_638",
-      "format": null,
-      "screen": null,
-      "end_time": null,
-      "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692528+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378097+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3754,7 +3610,31 @@
       "screen": null,
       "end_time": "2026-12-03T22:46:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.001028+00:00"
+      "scraped_at": "2026-11-23T17:17:31.652634+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "To Hold a Mountain",
+      "start_time": "2026-12-03T20:55:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6446699.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.378278+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "I See Buildings Fall Like Lightning",
+      "start_time": "2026-12-04T10:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6691822.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.378497+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3766,7 +3646,7 @@
       "screen": null,
       "end_time": "2026-12-04T13:11:00+00:00",
       "notes": "4K; Subtitled",
-      "scraped_at": "2026-11-22T13:59:01.001336+00:00"
+      "scraped_at": "2026-11-23T17:17:31.652950+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3778,7 +3658,7 @@
       "screen": null,
       "end_time": "2026-12-04T13:44:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.987440+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639474+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3790,7 +3670,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692734+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378511+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3802,7 +3682,7 @@
       "screen": null,
       "end_time": "2026-12-04T16:39:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.985754+00:00"
+      "scraped_at": "2026-11-23T17:17:31.637868+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3814,7 +3694,19 @@
       "screen": null,
       "end_time": "2026-12-04T17:01:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.979612+00:00"
+      "scraped_at": "2026-11-23T17:17:31.631822+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Maverick - The Epic Adventures of David Lean",
+      "start_time": "2026-12-04T15:00:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511404.TcsSection_3060731",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.378624+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3826,7 +3718,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692748+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378523+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3838,7 +3730,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692848+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378710+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3850,7 +3742,7 @@
       "screen": null,
       "end_time": "2026-12-04T18:59:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987493+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639522+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3862,7 +3754,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692939+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378797+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3874,7 +3766,7 @@
       "screen": null,
       "end_time": "2026-12-04T19:43:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.001902+00:00"
+      "scraped_at": "2026-11-23T17:17:31.653490+00:00"
     },
     {
       "cinema_id": "rio",
@@ -3886,7 +3778,19 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885723+00:00"
+      "scraped_at": "2026-11-23T17:16:26.259027+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "JUST LOOK UP",
+      "start_time": "2026-12-04T18:20:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3212392.TcsSection_1299",
+      "format": null,
+      "screen": "Screen 2",
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:16:26.259038+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3898,7 +3802,7 @@
       "screen": null,
       "end_time": "2026-12-04T22:41:00+00:00",
       "notes": "4K",
-      "scraped_at": "2026-11-22T13:59:01.002955+00:00"
+      "scraped_at": "2026-11-23T17:17:31.654494+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3910,7 +3814,7 @@
       "screen": null,
       "end_time": "2026-12-04T23:00:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.990665+00:00"
+      "scraped_at": "2026-11-23T17:17:31.642669+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3922,7 +3826,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.692760+00:00"
+      "scraped_at": "2026-11-23T17:18:28.378535+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -3934,7 +3838,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:45.287110+00:00"
+      "scraped_at": "2026-11-23T17:18:17.003627+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3946,7 +3850,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Family Screening",
-      "scraped_at": "2026-11-22T13:59:52.693242+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379100+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3958,7 +3862,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693332+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379190+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3970,7 +3874,7 @@
       "screen": null,
       "end_time": "2026-12-05T13:28:00+00:00",
       "notes": "Subtitled",
-      "scraped_at": "2026-11-22T13:59:01.003724+00:00"
+      "scraped_at": "2026-11-23T17:17:31.655259+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -3982,7 +3886,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693438+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379279+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -3994,7 +3898,7 @@
       "screen": null,
       "end_time": "2026-12-05T13:44:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:00.987552+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639582+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4006,7 +3910,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693543+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379380+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4018,7 +3922,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693660+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379498+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4030,19 +3934,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693747+00:00"
-    },
-    {
-      "cinema_id": "rio",
-      "cinema_name": "Rio Cinema",
-      "film_title": "Never Watching Movies: COOLEY HIGH + Intro",
-      "start_time": "2026-12-05T14:30:00+00:00",
-      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_2998603.TcsSection_936",
-      "format": null,
-      "screen": "Screen 1",
-      "end_time": null,
-      "notes": "Special Performance; No Ads",
-      "scraped_at": "2026-11-22T13:58:52.885734+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379585+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4054,7 +3946,7 @@
       "screen": null,
       "end_time": "2026-12-05T15:59:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987601+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639632+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4066,7 +3958,7 @@
       "screen": null,
       "end_time": "2026-12-05T16:28:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.004153+00:00"
+      "scraped_at": "2026-11-23T17:17:31.655661+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4078,7 +3970,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693838+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379677+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4090,7 +3982,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693927+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379767+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4102,7 +3994,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693557+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379394+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4114,7 +4006,7 @@
       "screen": null,
       "end_time": "2026-12-05T19:25:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.004555+00:00"
+      "scraped_at": "2026-11-23T17:17:31.656057+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4126,7 +4018,19 @@
       "screen": null,
       "end_time": "2026-12-05T18:59:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987651+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639682+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "JUST LOOK UP",
+      "start_time": "2026-12-05T18:20:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3212393.TcsSection_1299",
+      "format": null,
+      "screen": "Screen 2",
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:16:26.259047+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4138,7 +4042,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.693570+00:00"
+      "scraped_at": "2026-11-23T17:18:28.379407+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4150,7 +4054,7 @@
       "screen": null,
       "end_time": "2026-12-05T22:25:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:00.990727+00:00"
+      "scraped_at": "2026-11-23T17:17:31.642730+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4162,7 +4066,7 @@
       "screen": null,
       "end_time": "2026-12-05T21:59:00+00:00",
       "notes": "Sing Along",
-      "scraped_at": "2026-11-22T13:59:00.987702+00:00"
+      "scraped_at": "2026-11-23T17:17:31.639730+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4174,7 +4078,7 @@
       "screen": null,
       "end_time": "2026-12-06T08:48:00+00:00",
       "notes": "35mm",
-      "scraped_at": "2026-11-22T13:59:01.004806+00:00"
+      "scraped_at": "2026-11-23T17:17:31.656298+00:00"
     },
     {
       "cinema_id": "prince-charles-cinema",
@@ -4186,7 +4090,7 @@
       "screen": null,
       "end_time": "2026-12-06T08:05:00+00:00",
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:01.005111+00:00"
+      "scraped_at": "2026-11-23T17:17:31.656600+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4198,7 +4102,7 @@
       "screen": null,
       "end_time": null,
       "notes": "Family Screening",
-      "scraped_at": "2026-11-22T13:59:52.694172+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380015+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4210,7 +4114,31 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.694274+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380118+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "Home Alone",
+      "start_time": "2026-12-06T11:45:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628039",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T13:28:00+00:00",
+      "notes": null,
+      "scraped_at": "2026-11-23T17:17:31.653553+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "The Muppet Christmas Carol",
+      "start_time": "2026-12-06T12:00:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628014",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T13:29:00+00:00",
+      "notes": null,
+      "scraped_at": "2026-11-23T17:17:31.639789+00:00"
     },
     {
       "cinema_id": "barbican-cinema",
@@ -4222,7 +4150,7 @@
       "screen": null,
       "end_time": null,
       "notes": "15",
-      "scraped_at": "2026-11-22T13:59:49.712120+00:00"
+      "scraped_at": "2026-11-23T17:18:24.503834+00:00"
     },
     {
       "cinema_id": "rio",
@@ -4234,7 +4162,7 @@
       "screen": "Screen 1",
       "end_time": null,
       "notes": "Special Performance",
-      "scraped_at": "2026-11-22T13:58:52.885745+00:00"
+      "scraped_at": "2026-11-23T17:16:26.259096+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4246,7 +4174,43 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.694388+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380232+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "The Muppet Christmas Carol",
+      "start_time": "2026-12-06T14:25:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628015",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T15:54:00+00:00",
+      "notes": "Sing Along",
+      "scraped_at": "2026-11-23T17:17:31.639838+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "Esther Anderson Retrospective: THE THREE DUMAS",
+      "start_time": "2026-12-06T14:30:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3124815.TcsSection_1299",
+      "format": null,
+      "screen": "Screen 2",
+      "end_time": null,
+      "notes": "Special Performance; No Ads",
+      "scraped_at": "2026-11-23T17:16:26.259108+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "Elf",
+      "start_time": "2026-12-06T14:50:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628040",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T16:27:00+00:00",
+      "notes": null,
+      "scraped_at": "2026-11-23T17:17:31.656889+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4258,7 +4222,7 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.694496+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380323+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4270,7 +4234,19 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.694588+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380411+00:00"
+    },
+    {
+      "cinema_id": "barbican-cinema",
+      "cinema_name": "Barbican Cinema",
+      "film_title": "LIAF: Closing Night Gala - The Best of the Fest",
+      "start_time": "2026-12-06T17:00:00+00:00",
+      "booking_url": "https://www.barbican.org.uk/whats-on/2026/12/06/liaf-closing-night-gala-the-best-of-the-fest-18",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "18*",
+      "scraped_at": "2026-11-23T17:18:19.545047+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4282,7 +4258,43 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.694289+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380131+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "JUST LOOK UP",
+      "start_time": "2026-12-06T17:20:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3212394.TcsSection_1299",
+      "format": null,
+      "screen": "Screen 2",
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:16:26.259056+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "Cinema Tehran: BASHU THE LITTLE STRANGER",
+      "start_time": "2026-12-06T17:30:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3184078.TcsSection_936",
+      "format": null,
+      "screen": "Screen 1",
+      "end_time": null,
+      "notes": "Special Performance",
+      "scraped_at": "2026-11-23T17:16:26.259119+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "The Muppet Christmas Carol",
+      "start_time": "2026-12-06T17:30:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628041",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T18:59:00+00:00",
+      "notes": "Sing Along",
+      "scraped_at": "2026-11-23T17:17:31.639886+00:00"
     },
     {
       "cinema_id": "garden-cinema",
@@ -4294,20 +4306,116 @@
       "screen": null,
       "end_time": null,
       "notes": null,
-      "scraped_at": "2026-11-22T13:59:52.694301+00:00"
+      "scraped_at": "2026-11-23T17:18:28.380143+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "Brazil",
+      "start_time": "2026-12-06T20:10:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628527",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T22:32:00+00:00",
+      "notes": null,
+      "scraped_at": "2026-11-23T17:17:31.657914+00:00"
+    },
+    {
+      "cinema_id": "barbican-cinema",
+      "cinema_name": "Barbican Cinema",
+      "film_title": "LIAF: The Best of the Fest - Repeat",
+      "start_time": "2026-12-06T20:10:00+00:00",
+      "booking_url": "https://www.barbican.org.uk/whats-on/2026/12/06/liaf-the-best-of-the-fest-repeat-18",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "18*",
+      "scraped_at": "2026-11-23T17:18:21.023990+00:00"
+    },
+    {
+      "cinema_id": "prince-charles-cinema",
+      "cinema_name": "Prince Charles Cinema",
+      "film_title": "The Apartment",
+      "start_time": "2026-12-06T20:25:00+00:00",
+      "booking_url": "https://princecharlescinema.com/prince-charles-cinema/booknow/31628045",
+      "format": null,
+      "screen": null,
+      "end_time": "2026-12-06T22:30:00+00:00",
+      "notes": "35mm",
+      "scraped_at": "2026-11-23T17:17:31.658142+00:00"
+    },
+    {
+      "cinema_id": "barbican-cinema",
+      "cinema_name": "Barbican Cinema",
+      "film_title": "SCS: Cactus Pears (15) + ScreenTalk",
+      "start_time": "2026-12-07T11:00:00+00:00",
+      "booking_url": "https://www.barbican.org.uk/whats-on/2026/12/07/scs-cactus-pears-15-screentalk",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": "15",
+      "scraped_at": "2026-11-23T17:18:25.285780+00:00"
+    },
+    {
+      "cinema_id": "rio",
+      "cinema_name": "Rio Cinema",
+      "film_title": "Classic Matinee: LOVE, ACTUALLY",
+      "start_time": "2026-12-07T14:30:00+00:00",
+      "booking_url": "https://riocinema.org.uk/Rio.dll/Booking?Booking=TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_3211610.TcsSection_936",
+      "format": null,
+      "screen": "Screen 1",
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:16:26.259129+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "I See Buildings Fall Like Lightning",
+      "start_time": "2026-12-07T15:30:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395560.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.380584+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "Maverick - The Epic Adventures of David Lean",
+      "start_time": "2026-12-07T17:45:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6511410.TcsSection_971",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.380687+00:00"
+    },
+    {
+      "cinema_id": "garden-cinema",
+      "cinema_name": "The Garden Cinema",
+      "film_title": "I See Buildings Fall Like Lightning",
+      "start_time": "2026-12-07T20:30:00+00:00",
+      "booking_url": "https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_0.TcsWebTab_0.TcsPerformance_6395562.TcsSection_638",
+      "format": null,
+      "screen": null,
+      "end_time": null,
+      "notes": null,
+      "scraped_at": "2026-11-23T17:18:28.380598+00:00"
     }
   ],
-  "generated_at": "2026-11-22T14:01:48.668511",
-  "total_screenings": 358,
+  "generated_at": "2026-11-23T17:20:24.458205",
+  "total_screenings": 367,
   "cinemas": 8,
   "stats": {
-    "Rio Cinema": 55,
+    "Rio Cinema": 53,
     "Curzon Hoxton": 0,
-    "Prince Charles Cinema": 98,
-    "Barbican Cinema": 43,
-    "Garden Cinema": 115,
+    "Prince Charles Cinema": 95,
+    "Barbican Cinema": 39,
+    "Garden Cinema": 132,
     "BFI IMAX": 0,
-    "Everyman Broadgate": 47,
+    "Everyman Broadgate": 48,
     "Vue Islington": 0
   }
 }
